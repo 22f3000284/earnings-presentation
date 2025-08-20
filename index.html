@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/theme/black.css">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Slide 1: Markdown example -->
+    <section data-markdown>
+      <textarea data-template>
+# Quarterly Earnings Report  
+**Prepared by:** 22f3000284@ds.study.iitm.ac.in  
+
+Welcome to the interactive quarterly earnings presentation.
+      </textarea>
+    </section>
+
+    <!-- Slide 2: Fragments (animated list) -->
+    <section>
+      <h2>Key Highlights</h2>
+      <ul>
+        <li class="fragment">Revenue growth of 12%</li>
+        <li class="fragment">Operating margin improved</li>
+        <li class="fragment">Strong Q4 performance</li>
+      </ul>
+    </section>
+
+    <!-- Slide 3: Code sample with syntax highlighting -->
+    <section>
+      <h2>Python Revenue Forecast Model</h2>
+      <pre><code class="language-python">
+import pandas as pd
+
+growth_rate = 0.12
+revenue_q4 = 250_000_000
+forecast_q1 = revenue_q4 * (1 + growth_rate)
+print(f"Forecast Q1 Revenue: {forecast_q1}")
+      </code></pre>
+    </section>
+
+    <!-- Slide 4: Financial formula with MathJax -->
+    <section>
+      <h2>Financial Formula</h2>
+      <p>Net Present Value (NPV):</p>
+      <p>
+        \( NPV = \sum_{t=1}^{T} \frac{C_t}{(1+r)^t} \)
+      </p>
+    </section>
+
+    <!-- Slide 5: Speaker notes -->
+    <section>
+      <h2>Closing Remarks</h2>
+      <p>Thank you for reviewing our quarterly results.</p>
+      <aside class="notes">
+        Remind stakeholders of next steps:  
+        - Emphasize long-term strategy  
+        - Highlight risk management efforts  
+      </aside>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/plugin/math/math.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ]
+  });
+</script>
+</body>
+</html>
